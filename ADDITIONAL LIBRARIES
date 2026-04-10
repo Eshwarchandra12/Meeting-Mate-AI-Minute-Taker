@@ -1,0 +1,13 @@
+pip install PyQt5
+
+pip install deepgram
+
+pip install python-dotenv
+
+pip install openai
+
+pip install sumy
+
+pip install nltk
+
+VB cable as default(recording and playback tab)
